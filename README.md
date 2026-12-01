@@ -1,16 +1,51 @@
-# React + Vite
+# Jogo da Velha (Tic-Tac-Toe)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação web do clássico Jogo da Velha desenvolvida em React com Vite como atividade prática da disciplina de Front-End. O jogo permite partidas para dois jogadores locais (`X` e `O`) com validação automática de vitória ou empate, bloqueio de jogadas inválidas e reinício imediato da partida.
 
-Currently, two official plugins are available:
+## Funcionalidades
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+- Tabuleiro interativo 3x3 com alternância automática entre os jogadores **X** e **O**
+- Exibição dinâmica do status da partida (próximo jogador, vencedor ou empate)
+- Bloqueio de cliques em casas já preenchidas e após o término da partida
+- Verificação das 8 combinações possíveis de vitória (linhas, colunas e diagonais)
+- Botão **Novo Jogo** para limpar o tabuleiro e iniciar uma nova partida
 
-## React Compiler
+## Tecnologias Utilizadas
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **React**
+- **Vite**
+- **JavaScript (ES6+)**
+- **HTML5 e CSS3**
 
-## Expanding the ESLint configuration
+## Pré-requisitos
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- [Node.js](https://nodejs.org/) (versão 18 ou superior recomendada)
+- **npm** (instalado junto com o Node.js)
+
+## Como Executar o Projeto
+
+1. Clone este repositório:
+   ```bash
+   git clone [https://github.com/GiovannaLima1/tic-tac-toe-react.git](https://github.com/GiovannaLima1/tic-tac-toe-react.git)
+   ```
+
+2. Acesse a pasta do projeto:
+   ```bash
+   cd tic-tac-toe-react
+   ```
+
+3. Instale as dependências:
+   ```bash
+   npm install
+   ```
+
+4. Inicie o servidor de desenvolvimento:
+   ```bash
+   npm run dev
+   ```
+
+5. Acesse no navegador o endereço exibido no terminal (geralmente `http://localhost:5173`).
+
+## Autora
+
+**Giovanna Tavares de Lima**

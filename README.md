@@ -46,6 +46,10 @@ Aplicação web do clássico Jogo da Velha desenvolvida em React com Vite como a
 
 5. Acesse no navegador o endereço exibido no terminal (geralmente `http://localhost:5173`).
 
+## Demonstração
+
+![Jogo da Velha em execução no navegador](./src/assets/jogo-da-velha.png)
+
 ## Autora
 
 **Giovanna Tavares de Lima**
